@@ -421,3 +421,18 @@ Rejected
 
 About
 : licences
+
+---
+
+
+<a id="2026-12-03-ways-from-one-research"></a>
+### Four concepts of the playbook carry findings of one-research
+
+Entry date
+: 2026-12-03
+
+Done
+: On the author's approval (Approve all, 2026-12-03): one-fact-one-place, check-the-property and state-in-the-repo amended; lifetimes-have-owners added, sourced to one-research's WAYS.md.
+
+About
+: one-fact-one-place

@@ -245,3 +245,22 @@ Year
 
 Cited by
 : [Words are decisions](concepts.md#words-are-decisions)
+
+
+<a id="one-research-ways"></a>
+### one-research: the ways, from one-research (WAYS.md) - six findings with the pains each would have prevented
+
+Url
+: https://github.com/grenudi/one-research/blob/main/WAYS.md
+
+Author
+: grenudi
+
+Year
+: 2026
+
+Takes
+: The six findings, the 47 recorded pains they answer, and the exact changes proposed here
+
+Cited by
+: [Lifetimes have owners](concepts.md#lifetimes-have-owners)
