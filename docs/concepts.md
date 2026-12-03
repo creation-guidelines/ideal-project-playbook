@@ -72,7 +72,7 @@ Sources
 ### A fact, a word or a rule lives in one place
 
 Summary
-: A sentence a person reads, a plural, a rule about disks, a way of counting: written once, in the layer that owns it, and used everywhere. Every copy is a place it can come out differently. Guards forbid the copy, and a helper makes the one place cheap to use.
+: A sentence a person reads, a plural, a rule about disks, a way of counting: written once, in the layer that owns it, and used everywhere. Every copy is a place it can come out differently. Guards forbid the copy, and a helper makes the one place cheap to use. The same holds between tools and repositories: a version, a path, a count or a list of members that another owner holds is asked of that owner or referred to by its id, and a copy that must exist has one mover - a command that renews it - never a person who remembers.
 
 Tags
 : structure, clarity
@@ -176,7 +176,7 @@ Sources
 ### Check the property, not the symptom
 
 Summary
-: A compile, a green build or a passing test is not the check that a change did what you meant. Check the property itself: that no string literal changed under a rename, that the output is byte-identical, that the real program says what you think it says. Almost every surprise in this project was a symptom taken for the property.
+: A compile, a green build or a passing test is not the check that a change did what you meant. Check the property itself: that no string literal changed under a rename, that the output is byte-identical, that the real program says what you think it says. Almost every surprise in this project was a symptom taken for the property. The property is asked of the thing, or of the one origin it was made from; a value typed into the check is a second copy of the answer, and a check of one stage (the image) says nothing of another (the running device).
 
 Tags
 : discipline
@@ -298,7 +298,7 @@ Sources
 ### State and plans live in the repository
 
 Summary
-: An agent's memory is not the project's memory. The plan (backlog), the decisions (log), the rules (agent notes) and the documentation of the tools are files in the repository, so no session starts over and any agent can continue where another stopped.
+: An agent's memory is not the project's memory. The plan (backlog), the decisions (log), the rules (agent notes) and the documentation of the tools are files in the repository, so no session starts over and any agent can continue where another stopped. State is rows, not prose: a status, a wait, a go is a field the next session reads, and the page that says it is generated from it.
 
 Tags
 : process
@@ -615,3 +615,16 @@ Tags
 
 Sources
 : [Federal Plain Language Guidelines](https://www.plainlanguage.gov/guidelines/), [Politics and the English Language](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/), [Domain-Driven Design (the ubiquitous language)](https://www.domainlanguage.com/ddd/)
+
+
+<a id="lifetimes-have-owners"></a>
+### Lifetimes have owners
+
+Summary
+: Lifetimes have owners. A run that makes something finite - a scratch folder, a worktree, a lease - cleans it or names who does; the gate or the patrol measures the limit. Found twice in this project: builds filling a RAM disk, and leftovers of ended runs nobody owned.
+
+Tags
+: ["principle"]
+
+Sources
+: [one-research: the ways, from one-research (WAYS.md) - six findings with the pains each would have prevented](https://github.com/grenudi/one-research/blob/main/WAYS.md)
