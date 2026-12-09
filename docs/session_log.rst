@@ -487,3 +487,20 @@ Done
 
 About
     one-fact-one-place
+
+----
+
+
+.. _2026-12-09-licence-0bsd-said-once:
+
+Licence 0BSD, said once
+-----------------------
+
+Entry date
+    2026-12-09
+
+Done
+    On the author's ask of 2026-12-09 (practice licence-said-once): the whole repository is 0BSD, said once in a root LICENSE. LICENSE-MIT, LICENSE-APACHE, LICENSE-CC-BY-SA-4.0, REUSE.toml and bin/check-licences.sh (and its CI step) are gone; the SPDX headers of kit/ and tools/ are taken out, kit/rust/split-module.py writes none; the README's Licence section names 0BSD.
+
+About
+    licences

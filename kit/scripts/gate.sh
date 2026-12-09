@@ -1,8 +1,4 @@
 #!/bin/bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: MIT OR Apache-2.0
-#
 # Generalised from snapall's dev/gate.sh: the step mechanism is the part worth keeping; the steps are your project's.
 #
 # Every check that has to pass before a change is pushed, in one command with a compact result.

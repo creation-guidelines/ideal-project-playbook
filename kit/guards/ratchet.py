@@ -1,7 +1,3 @@
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: MIT OR Apache-2.0
-
 """A ratchet: debts that are recorded as data and may only shrink.
 
 A rule that cannot be met today is not a reason to have no rule. The ratchet records, per offender, how bad it is now; a test then

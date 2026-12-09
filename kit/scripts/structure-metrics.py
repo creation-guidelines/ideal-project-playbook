@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: MIT OR Apache-2.0
-#
 # Generalised from snapall's dev/structure-metrics.py: language-neutral, with the source folders as options.
 
 """How the shape of the code changes over time, so progress is a number and not an impression.

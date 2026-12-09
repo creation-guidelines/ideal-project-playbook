@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: MIT OR Apache-2.0
-#
 # Generalised from snapall's dev/sample-modules.py: the layers and the files are options, and the defaults cover common languages.
 
 """Pick modules at random to read as a stranger, because that finds what no guard measures.

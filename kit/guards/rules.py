@@ -1,7 +1,3 @@
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: MIT OR Apache-2.0
-
 """The catalogue of guards, as functions: each reads source files and returns ``{name: number}``, which is exactly what ``ratchet.check`` takes.
 
     files_too_long(files)                      lines per file                                  (a file is short enough to read whole)
