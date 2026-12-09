@@ -1,7 +1,3 @@
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: MIT OR Apache-2.0
-
 """The outline: every module of a program with the first sentence that says what it is for, which a stranger can read alone.
 
     outline.py [--layer NAME=DIR]... [--out FILE]

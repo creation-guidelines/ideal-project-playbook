@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: MIT OR Apache-2.0
-#
 # Generalised from snapall's dev/ship.py: what was specific to that project is a setting (SHIP_* environment variables, below).
 
 """Ship the current branch: push, open the pull request, wait for CI, merge, wait for main, release, verify the release.

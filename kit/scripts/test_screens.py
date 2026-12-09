@@ -1,7 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: MIT OR Apache-2.0
 
 """Tests for screens.py, against a tiny terminal program written here. Plain asserts: ``python3 kit/scripts/test_screens.py``. Needs pyte (skipped loudly without it)."""
 import importlib.util

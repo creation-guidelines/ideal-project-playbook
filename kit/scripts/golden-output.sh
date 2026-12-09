@@ -1,8 +1,4 @@
 #!/bin/bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: MIT OR Apache-2.0
-#
 # Generalised from snapall's dev/golden-output.sh: the commands, the fixture and what is unstable are files and hooks you give it.
 #
 # What a program prints, for a fixed list of commands: text, JSON, error messages and exit codes, with what changes from run to run

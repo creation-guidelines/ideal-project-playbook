@@ -1,7 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: MIT OR Apache-2.0
 
 """Tests for structure-metrics.py. Plain asserts, no framework: ``python3 kit/scripts/test_structure_metrics.py``."""
 import importlib.util

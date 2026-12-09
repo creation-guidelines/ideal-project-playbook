@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: MIT OR Apache-2.0
-#
 # Generalised from snapall's ci-timings.py: the repository is read from the origin remote.
 
 """What CI costs, from the runs GitHub kept: wall time, job minutes, and where the time goes.

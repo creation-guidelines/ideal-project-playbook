@@ -14,3 +14,4 @@
 {"id":"g-20261119-005445","at":"2026-11-19T00:54:45Z","by":"ikb-cli","kind":"docs","summary":"backlog: retire-own-python ports to Rust, shell only for glue"}
 {"id":"g-20261203-004230","at":"2026-12-03T00:42:30Z","by":"mll","kind":"docs","summary":"Four concepts carry the findings of one-research: three amended, one added"}
 {"id":"g-20261207-052432","at":"2026-12-07T05:24:32Z","by":"tad update-pins","kind":"build","summary":"tad 0.8.0: the pin moved, the data and documents re-rendered"}
+{"id":"g-20261209-134538","at":"2026-12-09T13:45:38Z","by":"b-ia-zbe--builder--ideal-agent--zero-bsd-everywhere.b396d9","kind":"chore","summary":"licence is 0BSD, said once in a root LICENSE (practice licence-said-once)"}
