@@ -88,7 +88,7 @@ Before the first improvement, make these exist. Each is small.
    ``docs/development-log`` (newest first; what, why, evidence; dated from ``date``).
 2. **Conventional Commit titles, squash merges only**, so history is a readable list and a
    release tool can read it. The pull request title becomes the commit.
-3. A **fast local gate**: one command running format, lint, docs, links, licence check and
+3. A **fast local gate**: one command running format, lint, docs, links and
    the tests, one line per step, each step's log in a file. (``dev/gate.sh``.)
 4. A **shipper**: one script that pushes, opens the pull request, waits for checks, merges,
    and (when the policy says) releases and verifies. Stateless and resumable. (``dev/ship.py``.)

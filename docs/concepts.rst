@@ -393,7 +393,7 @@ A fast local gate; CI for the rest
 ----------------------------------
 
 Summary
-    One command runs what must pass before shipping (format, lint, docs, links, licences, tests), writes each step's log to a file and prints one line per step. CI runs the heavy matrix. The gate is for reproducing a failure and for catching mistakes early, not a substitute for the pull request.
+    One command runs what must pass before shipping (format, lint, docs, links, tests), writes each step's log to a file and prints one line per step. CI runs the heavy matrix. The gate is for reproducing a failure and for catching mistakes early, not a substitute for the pull request.
 
 Tags
     automation, process
