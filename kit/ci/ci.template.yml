@@ -73,9 +73,11 @@ jobs:
 
   # Dependencies: a PREBUILT checker (not one compiled from source on every run: that was 181 of 193 seconds on the project this came from).
   advisories:
-    name: licences and advisories
+    name: advisories
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
       - uses: EmbarkStudios/cargo-deny-action@v2     # for Rust; use your ecosystem's prebuilt equivalent
+        with:
+          command: check bans sources advisories
