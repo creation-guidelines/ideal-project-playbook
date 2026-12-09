@@ -451,29 +451,6 @@ Rejected
 ----
 
 
-.. _2026-11-19-the-kit-s-scripts-were-relicensed-from-gpl-3-0:
-
-The kit's scripts were relicensed from GPL-3.0-or-later to MIT OR Apache-2.0
-----------------------------------------------------------------------------
-
-Entry date
-    2026-11-19
-
-Done
-    The author's word, relayed by the coordinator on 2026-11-19: "Relicense to MIT/Apache". The 25 SPDX headers in kit/ and tools/ now read MIT OR Apache-2.0; the author holds the copyright (the kit was written for him), so no other holder is asked. The knowledge stays CC-BY-SA-4.0.
-
-Considered
-    Keeping the kit GPL-3.0-or-later with its own LICENSE-GPL.
-
-Rejected
-    Keeping GPL: the author chose permissive for the scripts, which are meant to be copied into other projects.
-
-About
-    licences
-
-----
-
-
 .. _2026-12-03-ways-from-one-research:
 
 Four concepts of the playbook carry findings of one-research
@@ -487,20 +464,3 @@ Done
 
 About
     one-fact-one-place
-
-----
-
-
-.. _2026-12-09-licence-0bsd-said-once:
-
-Licence 0BSD, said once
------------------------
-
-Entry date
-    2026-12-09
-
-Done
-    On the author's ask of 2026-12-09 (practice licence-said-once): the whole repository is 0BSD, said once in a root LICENSE. LICENSE-MIT, LICENSE-APACHE, LICENSE-CC-BY-SA-4.0, REUSE.toml and bin/check-licences.sh (and its CI step) are gone; the SPDX headers of kit/ and tools/ are taken out, kit/rust/split-module.py writes none; the README's Licence section names 0BSD.
-
-About
-    licences
