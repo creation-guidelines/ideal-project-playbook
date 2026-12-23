@@ -17,3 +17,5 @@
 {"id":"g-20261209-134538","at":"2026-12-09T13:45:38Z","by":"claude","kind":"chore","summary":"LICENSE"}
 {"id":"g-20261209-144606","at":"2026-12-09T14:46:06Z","by":"claude","kind":"chore","summary":"LICENSE"}
 {"id":"g-20261209-151306","at":"2026-12-09T15:13:06Z","by":"claude","kind":"chore","summary":"LICENSE"}
+{"id":"g-20261223-142519","at":"2026-12-23T14:25:19Z","by":"idealkb update-pins","kind":"build","summary":"ideal-knowledge-base 0.41.2: the pin moved"}
+{"id":"g-20261223-142624","at":"2026-12-23T14:26:24Z","by":"idealkb update-pins","kind":"build","summary":"ideal-knowledge-base 0.41.2: the pin moved, the docs re-rendered"}
