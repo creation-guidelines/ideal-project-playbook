@@ -31,3 +31,4 @@
 {"id":"g-20261225-002012","at":"2026-12-25T00:20:12Z","by":"idealkb update-pins","kind":"build","summary":"ideal-knowledge-base 0.52.0: the pin moved"}
 {"id":"g-20261227-182610","at":"2026-12-27T18:26:10Z","by":"idealkb update-pins","kind":"build","summary":"ideal-knowledge-base 0.52.1: the pin moved"}
 {"id":"g-20261227-192628","at":"2026-12-27T19:26:28Z","by":"idealkb update-pins","kind":"build","summary":"ideal-knowledge-base 0.53.0: the pin moved"}
+{"id":"g-20261228-051025","at":"2026-12-28T05:10:25Z","by":"tad update-pins","kind":"build","summary":"tad 0.20.0: the pin moved, the data re-canonicalized"}
