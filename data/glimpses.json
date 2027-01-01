@@ -34,3 +34,4 @@
 {"id":"g-20261228-051025","at":"2026-12-28T05:10:25Z","by":"tad update-pins","kind":"build","summary":"tad 0.20.0: the pin moved, the data re-canonicalized"}
 {"id":"g-20270101-045528","at":"2027-01-01T04:55:28Z","by":"ideal-agent-builder.d2219f","kind":"fix","summary":"the pages are written from the rows again, and a stale one fails the check"}
 {"id":"g-20270101-062607","at":"2027-01-01T06:26:07Z","by":"idealkb update-pins","kind":"build","summary":"ideal-knowledge-base 0.56.0: the pin moved"}
+{"id":"g-20270101-062713","at":"2027-01-01T06:27:13Z","by":"ideal-agent-builder.d2219f","kind":"build","summary":"the list of pages ikb wrote is kept, so one left behind is seen"}
