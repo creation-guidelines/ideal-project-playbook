@@ -1,4 +1,4 @@
-.. Generated from data/ by tad. Do not edit by hand.
+.. Written by ikb compose from the rows: change those, not this page.
 
 Kinds
 =====

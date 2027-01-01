@@ -1,4 +1,4 @@
-.. Generated from data/ by tad. Do not edit by hand.
+.. Written by ikb compose from the rows: change those, not this page.
 
 Session Log
 ===========
@@ -426,7 +426,7 @@ Entry date
     2026-11-11
 
 Done
-    The playbook is the first repository on tad in Rust: tables.toml (the tables and the rules across them) is the authority, tad is installed from its pinned release with its checksum checked, and the vendored .tad copy, schema.sql, load.sql and checks/\*.sql are gone. AGENTS.rst got simpler. The switch's commit said the documents would change; none did - the older renderer wrote the same reStructuredText for this repository's shapes.
+    The playbook is the first repository on tad in Rust: tables.toml (the tables and the rules across them) is the authority, tad is installed from its pinned release with its checksum checked, and the vendored .tad copy, schema.sql, load.sql and ``checks/*.sql`` are gone. AGENTS.rst got simpler. The switch's commit said the documents would change; none did - the older renderer wrote the same reStructuredText for this repository's shapes.
 
 ----
 
@@ -464,3 +464,26 @@ Done
 
 About
     one-fact-one-place
+
+----
+
+
+.. _2027-01-01-the-pages-are-written-from-the-rows-again-and-a:
+
+The pages are written from the rows again, and a stale page fails the check
+---------------------------------------------------------------------------
+
+Entry date
+    2027-01-01
+
+Done
+    Seven pages under docs/ (index, concepts, session log, sources, backlog, kinds, thing questions) are each written by a query of their own through ikb compose, at the same addresses and with the same bytes as tad's last render, but for the notice, a tag that had been recorded as the text of a list, and code marks in one entry. make verify now compares every page with its query; until today it dropped the failure of a command that no longer exists and said the docs were fresh, so a page changed by hand passed. The base follows ideal-knowledge-base 0.55.0, the first release whose composed pages may be reStructuredText.
+
+Considered
+    Turning the pages to Markdown, as the software canon has them.
+
+Rejected
+    That: the site and the chapters are reStructuredText, and every address people use ends in it.
+
+About
+    pages-by-ikb-compose

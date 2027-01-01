@@ -1,4 +1,4 @@
-.. Generated from data/ by tad. Do not edit by hand.
+.. Written by ikb compose from the rows: change those, not this page.
 
 Concepts
 ========
@@ -701,7 +701,7 @@ Summary
     Lifetimes have owners. A run that makes something finite - a scratch folder, a worktree, a lease - cleans it or names who does; the gate or the patrol measures the limit. Found twice in this project: builds filling a RAM disk, and leftovers of ended runs nobody owned.
 
 Tags
-    ["principle"]
+    principle
 
 Sources
     `one-research: the ways, from one-research (WAYS.md) - six findings with the pains each would have prevented <https://github.com/grenudi/one-research/blob/main/WAYS.md>`__
