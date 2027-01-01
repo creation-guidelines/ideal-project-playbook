@@ -36,7 +36,7 @@ What is here
     release policy, the gate, golden output, a screen driver for terminal programs, structure metrics, the scans, the starting files for a project, CI and release configuration, and the
     two tools that rewrite code (a splitter and a lexer-based renamer).
 ``docs/``
-    The same knowledge as **data**, rendered: 33 practices and how they relate (``docs/concepts.rst``), the decisions with what was considered and rejected (``docs/session_log.rst``),
+    The same knowledge as **data**, as pages: the practices and how they relate (``docs/concepts.rst``), the decisions with what was considered and rejected (``docs/session_log.rst``),
     sources, and the backlog.
 
 The worked example
@@ -50,7 +50,7 @@ How this repository is built
 ----------------------------
 
 It is generated from `text-as-data-template <https://github.com/creation-guidelines/text-as-data-template>`__: the knowledge is kept as plain versioned **data** (``data/``, JSON lines declared by ``tables.toml``), the engine (`tad <https://github.com/creation-guidelines/tad-engine>`__, a released Rust tool) guards and canonicalises it, and the pages in ``docs/``
-are **rendered** from it. This repository renders **reStructuredText** (``DOCS_FORMAT=rst``), a format the engine learned for it; the prose in ``playbook/`` and ``kit/`` is hand-written ``.rst``.
+are **written** from it by ``ikb compose``, one query each, as **reStructuredText**; the prose in ``playbook/`` and ``kit/`` is hand-written ``.rst``.
 See ``AGENTS.rst`` for how to work in it.
 
 Status

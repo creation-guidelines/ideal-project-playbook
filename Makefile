@@ -1,11 +1,10 @@
-# Thin entry point. The data engine is tad (creation-guidelines/tad-engine), a released Rust tool; tables.toml declares the data.
+# Thin entry point. The data engine is tad (creation-guidelines/tad-engine), a released Rust tool; tables.toml declares the data;
+# the queries composed_pages names say how the pages read, and ikb writes them.
 SHELL := /bin/bash
 TAD ?= tad
-# The format of the rendered pages: md (the default), rst, or both as md,rst.
-export DOCS_FORMAT ?= rst
 
-.PHONY: setup check canon render test rst site sql verify
-setup:            ## install tad (its pinned release) and the tools' Python packages
+.PHONY: setup check canon pages land-regen test rst site sql verify
+setup:            ## install tad and ikb (their pinned releases) and the tools' Python packages
 	./bin/install-tad.sh
 	$(TAD) engine
 	sh bin/install-ikb.sh
@@ -14,8 +13,10 @@ check:            ## every row and every rule across tables (tables.toml)
 	$(TAD) check
 canon:            ## rewrite data/ in canonical form (only when it checks out)
 	$(TAD) canon
-render:           ## data/ -> docs/ (DOCS_FORMAT=md|rst|md,rst)
-	$(TAD) render
+pages: canon      ## docs/ from the data: every page written whole by its query (composed_pages)
+	$(TAD) engine >/dev/null
+	ikb compose
+land-regen: pages ## what land runs after it brought a branch up to a moved main
 test:             ## tests for kit/guards and the release policy in kit/scripts
 	python3 kit/guards/test_guards.py
 	python3 kit/guards/test_rules.py
@@ -32,11 +33,13 @@ site:             ## build the GitHub Pages site into _site/ (fails on a broken 
 	python3 tools/build_site.py
 sql:              ## ask the data in SQL: make sql Q="SELECT ..." (a change is kept only if every rule holds)
 	$(TAD) sql "$(Q)"
-verify: check   ## what CI runs: data is valid and canonical, docs are fresh
-	@before="$$(find data docs -type f -print0 | sort -z | xargs -0 sha256sum)"; \
-	$(TAD) canon && $(TAD) render; \
-	after="$$(find data docs -type f -print0 | sort -z | xargs -0 sha256sum)"; \
+verify: check     ## what CI runs: data is valid and canonical, and each page is what its query writes
+	$(TAD) engine >/dev/null
+	ikb compose --check
+	@before="$$(find data -type f -print0 | sort -z | xargs -0 sha256sum)"; \
+	$(TAD) canon || exit 1; \
+	after="$$(find data -type f -print0 | sort -z | xargs -0 sha256sum)"; \
 	if [ "$$before" != "$$after" ]; then \
-	  echo "data/ or docs/ was not canonical/fresh and has been rewritten. Review and commit:"; \
+	  echo "data/ was not canonical and has been rewritten. Review and commit:"; \
 	  diff <(echo "$$before") <(echo "$$after") || true; exit 1; \
-	fi; echo "verify: data canonical, docs fresh"
+	fi; echo "verify: data canonical, each page what its query writes"

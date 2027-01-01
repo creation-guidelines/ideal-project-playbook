@@ -17,11 +17,13 @@ jobs:
       - run: pip install -r tools/requirements.txt -r kit/requirements.txt
       - name: tad, from its pinned release
         run: TAD_DEST="$HOME/.local/bin" ./bin/install-tad.sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: ikb, from its pinned release
+        run: IKB_DEST="$HOME/.local/bin" sh bin/install-ikb.sh
       - name: Tooling tests
         run: make test
       - name: Documents are valid reStructuredText and name only real paths
         run: make rst
       - name: The site builds, and every link in it works
         run: make site
-      - name: Data valid, canonical, docs fresh
+      - name: Data valid and canonical, each page what its query writes
         run: make verify

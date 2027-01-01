@@ -32,3 +32,4 @@
 {"id":"g-20261227-182610","at":"2026-12-27T18:26:10Z","by":"idealkb update-pins","kind":"build","summary":"ideal-knowledge-base 0.52.1: the pin moved"}
 {"id":"g-20261227-192628","at":"2026-12-27T19:26:28Z","by":"idealkb update-pins","kind":"build","summary":"ideal-knowledge-base 0.53.0: the pin moved"}
 {"id":"g-20261228-051025","at":"2026-12-28T05:10:25Z","by":"tad update-pins","kind":"build","summary":"tad 0.20.0: the pin moved, the data re-canonicalized"}
+{"id":"g-20270101-045528","at":"2027-01-01T04:55:28Z","by":"ideal-agent-builder.d2219f","kind":"fix","summary":"the pages are written from the rows again, and a stale one fails the check"}

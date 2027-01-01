@@ -1,4 +1,4 @@
-.. Generated from data/ by tad. Do not edit by hand.
+.. Written by ikb compose from the rows: change those, not this page.
 
 Backlog
 =======
@@ -109,3 +109,36 @@ About
 
 Opened
     2026-11-19
+
+
+.. _pages-by-ikb-compose:
+
+The pages under docs/ are written from the rows again, and the check sees a stale one
+-------------------------------------------------------------------------------------
+
+Status
+    done
+
+Note
+    Seven pages are written by ikb compose, one query each, and make verify fails on a page that is not what its query writes. A hole left, and it is ikb's: a page under docs/ whose row is taken out of composed_pages stands still unseen, since compose looks for unnamed pages under docs/composed/ only.
+
+Opened
+    2027-01-01
+
+
+.. _frozen-pages-go:
+
+The old pages nothing writes any more leave docs/
+-------------------------------------------------
+
+Status
+    open
+
+Note
+    The pages of tad's last render still stand there: every ``docs/*.md``, and the ``.rst`` of composed_pages, concept_sources, decisions, hardware, research, summaries, thing_answers, things, turns, upstream_items and upstreams. Nothing in the repository links to them and the front page no longer lists them; the ``.rst`` ones are still on the site. Their removal needs a person's yes: the agent's safety check refused it.
+
+About
+    pages-by-ikb-compose
+
+Opened
+    2027-01-01
